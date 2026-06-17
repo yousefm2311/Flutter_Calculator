@@ -1,16 +1,42 @@
-# calculator_app
+# Flutter Calculator
 
-A new Flutter project.
+A Flutter calculator application focused on clean UI, input handling, and basic calculation workflows.
+
+## Status
+
+Public learning project.
+
+## Features
+
+- Calculator mobile interface
+- Basic arithmetic workflow
+- Flutter widget composition practice
+- Simple project structure for learning and reference
+
+## Tech Stack
+
+- Flutter
+- Dart
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/yousefm2311/Flutter_Calculator.git
+cd Flutter_Calculator
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Add a calculator screenshot before sharing this repository.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```md
+![Calculator screen](docs/screenshots/calculator.png)
+```
+
+## Author
+
+Yousef Mohamed
+
+- GitHub: https://github.com/yousefm2311
